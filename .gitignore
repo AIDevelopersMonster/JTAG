@@ -1,0 +1,14 @@
+# Local experiment outputs and temporary files
+*.tmp
+*.bak
+*.swp
+*.log
+.env
+.env.*
+__pycache__/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+local/

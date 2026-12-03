@@ -1,0 +1,16 @@
+2026-12-03 — excerpt from user-provided PowerShell output
+Local machine-specific InstanceId suffix omitted.
+
+PowerShell 7.6.10
+
+Status FriendlyName             InstanceId
+OK     USB-SERIAL CH340 (COM4)   USB\VID_1A86&PID_7523\[omitted]
+
+avrdude -c "?" 2>&1 | Select-String "jtag|atmelice"
+
+  jtag1slow               = Atmel JTAG ICE mkI (JTAGmkI)
+  jtagmkI                 = Atmel JTAG ICE mkI (JTAGmkI)
+  jtag1                   = Atmel JTAG ICE mkI (JTAGmkI)
+
+User confirmation: COM4 belongs to this device.
+No target connection or protocol exchange is asserted by this excerpt.
