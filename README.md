@@ -10,7 +10,7 @@
 
 | Раздел | Содержание | Состояние |
 |---|---|---|
-| [ATMEL-JTAG-ICE](ATMEL-JTAG-ICE/) | USB-клон AVR JTAG ICE, CH340 | USB PASS; протокол не проверен |
+| [ATMEL-JTAG-ICE](ATMEL-JTAG-ICE/) | USB-клон AVR JTAG ICE, CH340 | USB PASS; аппаратная идентификация выполнена; протокол не проверен |
 | [DAPLink-CMSIS-DAP](DAPLink-CMSIS-DAP/) | Отладчики CMSIS-DAP | План |
 | [WCH-Link](WCH-Link/) | Семейство WCH-Link | План |
 | [WCH-LinkE](WCH-LinkE/) | Семейство WCH-LinkE | План |
